@@ -1,3 +1,5 @@
+            
+
 #!/usr/bin/env bash
 # This script configures git to use the hooks in this directory
 
@@ -14,3 +16,4 @@ for hook in "$HOOKS_DIR"/*; do
     echo "  - $(basename "$hook")"
   fi
 done
+
